@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-color="purple">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mahaveer Sisodiya - Full Stack .NET Developer with 3+ years of experience in ASP.NET, .NET Core, and enterprise applications.">
+    <meta name="keywords"
+        content="Full Stack Developer, .NET Developer, ASP.NET, C#, SQL Server, Web Developer, Bhopal">
+    <meta name="author" content="Mahaveer Sisodiya">
+    <title>Mahaveer - Full Stack Developer</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="themes.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="hero-about.css">
+    <link rel="stylesheet" href="skills-projects.css">
+    <link rel="stylesheet" href="sections.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <!-- Cursor Animation -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Developer Background Graphics -->
+    <div class="dev-bg">
+        <div class="grid-pattern"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+    </div>
+
+    <!-- Theme Controls -->
+    <div class="theme-controls">
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">🌙</button>
+        <div class="color-picker">
+            <button class="color-picker-btn" title="Change Color Theme">🎨</button>
+            <div class="color-options">
+                <div class="color-option" data-color="bhagwa" title="Bhagwa (Saffron)"></div>
+                <div class="color-option active" data-color="purple" title="Purple"></div>
+                <div class="color-option" data-color="emerald" title="Emerald"></div>
+                <div class="color-option" data-color="rose" title="Rose"></div>
+                <div class="color-option" data-color="cyan" title="Cyan"></div>
+                <div class="color-option" data-color="amber" title="Amber"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo-link">
+                <img src="images/logo.png" alt="Mahaveer Logo" class="nav-logo-img">
+                <span class="nav-logo-text">Mahaveer Sisodiya</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#awards" class="nav-link">Awards</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span>Available for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm Mahaveer
+                        <span>Full Stack .NET Web Developer</span>
+                    </h1>
+                    <p class="hero-description">
+                        Building robust, scalable web applications with 3+ years of expertise in ASP.NET, .NET Core, and
+                        enterprise-level solutions for government and international projects.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>📧</span> Get In Touch
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>💼</span> View Projects
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="3">0</span>+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="15">0</span>+</div>
+                            <div class="stat-label">Projects Delivered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="5">0</span></div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image">&lt;/&gt;</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-main">
+                        <img src="images/profile.png" alt="Mahaveer Sisodiya" class="profile-photo">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>Full Stack Developer with 3+ years of experience in ASP.NET and .NET Core. Skilled in developing
+                        and managing both single and multi-layered applications.</p>
+                    <p>Strong in developing APIs, managing servers, and hosting applications. Experienced in security
+                        audits, fixing vulnerabilities, and integrating APIs. Proficient in SQL for effective database
+                        handling. Focused on delivering reliable, high-quality software that meets client needs.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">📍</div>
+                            <div class="detail-info">
+                                <span>Location</span>
+                                <strong>Bhopal, MP</strong>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">📱</div>
+                            <div class="detail-info">
+                                <span>Phone</span>
+                                <strong>+91 7987666551</strong>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">📧</div>
+                            <div class="detail-info">
+                                <span>Email</span>
+                                <strong>mahaveer07sisodiya@gmail.com</strong>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">💼</div>
+                            <div class="detail-info">
+                                <span>Experience</span>
+                                <strong>3+ Years</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="skills-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">A comprehensive toolkit for building modern, scalable applications</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">💻</div>
+                    <h3>Languages & Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">.NET Core 6/9</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Razor</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">jQuery</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">🏗️</div>
+                    <h3>Architecture & Patterns</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Clean Architecture</span>
+                        <span class="skill-tag">SOLID Principles</span>
+                        <span class="skill-tag">Repository Pattern</span>
+                        <span class="skill-tag">Dependency Injection</span>
+                        <span class="skill-tag">MVC Pattern</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">Stored Procedures</span>
+                        <span class="skill-tag">SSMS</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">SQL Job Creation</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Development Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LINQPad</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Visual Studio 2022</span>
+                        <span class="skill-tag">SSMS 2022</span>
+                        <span class="skill-tag">Postman</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">🔐</div>
+                    <h3>Authentication Services</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JWT</span>
+                        <span class="skill-tag">Ping OAuth2</span>
+                        <span class="skill-tag">Cookie Authentication</span>
+                        <span class="skill-tag">Claims Principal</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Server Knowledge</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Website Hosting</span>
+                        <span class="skill-tag">Port Management</span>
+                        <span class="skill-tag">SSL Integration</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">⚡</div>
+                    <h3>Other Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">API Integration</span>
+                        <span class="skill-tag">File Security</span>
+                        <span class="skill-tag">Error Handling</span>
+                        <span class="skill-tag">DevExtreme</span>
+                        <span class="skill-tag">Code Optimization</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="experience-header">
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-subtitle">Project experience across government and international domains</p>
+            </div>
+            <div class="experience-tabs">
+                <button class="tab-btn active" data-tab="work">💼 Work History</button>
+                <button class="tab-btn" data-tab="government">🏛️ Government Projects</button>
+                <button class="tab-btn" data-tab="international">🌍 International Projects</button>
+            </div>
+
+            <!-- Work History -->
+            <div class="experience-content active" id="work">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Full Stack Developer</h3>
+                            <p style="color: var(--accent); margin-bottom: 0.5rem;">SFA Technology, Bhopal</p>
+                            <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1rem;">Mar 2022 –
+                                Present</p>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Worked on multiple government and private portals utilizing .NET and .NET Core
+                                        MVC</li>
+                                    <li>Managed complete project lifecycle from development to deployment and live
+                                        support</li>
+                                    <li>Participated in live security audits, identifying and resolving vulnerabilities
+                                    </li>
+                                    <li>Collaborated with cross-functional teams to gather requirements and design
+                                        solutions</li>
+                                    <li>Provided ongoing support and maintenance for deployed applications</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Government Projects -->
+            <div class="experience-content" id="government">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">School Education Portal 3.0</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Full-stack development and deployment of User Management, Employee Directory,
+                                        Student Directory modules</li>
+                                    <li>Managed complete module lifecycle including DevExtreme Grid integration and
+                                        stored procedures</li>
+                                    <li>Integrated Samagra Portal APIs for seamless data exchange</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Scheme Management System</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Developed Laptop, Uniform, Cycle, Sanitary Pad, Hostel, and CWSN Scheme
+                                        Distribution modules</li>
+                                    <li>Payment Gateway Integration using XML, managed response and reprocessing of
+                                        failed transactions</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Student Directory Module</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Managed student registration, profile updates, academic promotions, and digital
+                                        TC generation</li>
+                                    <li>Multi-level scheme eligibility verification, EPO generation, payment
+                                        disbursement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">MP Seed Trace Portal</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Online platform for managing seed traceability for MP Beej Nigam Department</li>
+                                    <li>Managed grain procurement, distribution to farmers, and seed verification</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">MPCDF</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Integrated Samagra API for Milk Producer Registration and e-KYC Status
+                                        management</li>
+                                    <li>Managed live changes and feature updates independently over 2 years</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- International Projects -->
+            <div class="experience-content" id="international">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Asset Management System (P&G)</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Managed assets digitally across 5 plants: Mandideep, Goa, Hyderabad, Baddi
+                                        (India) & Johannesburg (South Africa)</li>
+                                    <li>Implemented SAP data import and asset verification by financial year</li>
+                                    <li>Integrated Ping OAuth2 and Microsoft Azure AD with JWT Authentication</li>
+                                    <li>Independently managed server, database, and technical support across all plants
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">E-TechDoc Management System (P&G)</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Digital application for managing P&G project inventory and status tracking</li>
+                                    <li>Streamlined tracking and reporting of project progress</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Baby Care Application (P&G)</h3>
+                            <div class="timeline-description">
+                                <ul>
+                                    <li>Comprehensive inventory management for P&G baby care products</li>
+                                    <li>Real-time inventory updates and user-friendly dashboards</li>
+                                    <li>Automated reporting for inventory turnover and product performance</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="projects-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Showcasing key projects that demonstrate technical expertise</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <div class="project-image">🏫</div>
+                    <div class="project-info">
+                        <span class="project-tag">Government</span>
+                        <h3 class="project-title">School Education Portal 3.0</h3>
+                        <p class="project-description">Comprehensive education management system for Madhya Pradesh with
+                            student & employee directories, scheme management.</p>
+                        <div class="project-tech">
+                            <span>.NET Core</span><span>SQL Server</span><span>DevExtreme</span><span>APIs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-image">📦</div>
+                    <div class="project-info">
+                        <span class="project-tag">International</span>
+                        <h3 class="project-title">Asset Management System (P&G)</h3>
+                        <p class="project-description">Digital asset tracking across 5 plants in India & South Africa
+                            with SAP integration and mobile APIs.</p>
+                        <div class="project-tech">
+                            <span>.NET Core</span><span>Azure AD</span><span>JWT</span><span>OAuth2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-image">🌱</div>
+                    <div class="project-info">
+                        <span class="project-tag">Government</span>
+                        <h3 class="project-title">MP Seed Trace Portal</h3>
+                        <p class="project-description">Seed traceability platform for MP Beej Nigam with grain
+                            procurement, distribution, and verification.</p>
+                        <div class="project-tech">
+                            <span>ASP.NET</span><span>SQL Server</span><span>Stored Procedures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-image">🏢</div>
+                    <div class="project-info">
+                        <span class="project-tag">International</span>
+                        <h3 class="project-title">Baby Care Application (P&G)</h3>
+                        <p class="project-description">Inventory management system with real-time updates, dashboards,
+                            and automated reporting.</p>
+                        <div class="project-tech">
+                            <span>.NET Core</span><span>SQL Server</span><span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-image">🥛</div>
+                    <div class="project-info">
+                        <span class="project-tag">Government</span>
+                        <h3 class="project-title">MPCDF Portal</h3>
+                        <p class="project-description">Milk Producer Registration with Samagra API integration and e-KYC
+                            Status management.</p>
+                        <div class="project-tech">
+                            <span>ASP.NET MVC</span><span>API Integration</span><span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-image">🌿</div>
+                    <div class="project-info">
+                        <span class="project-tag">Government</span>
+                        <h3 class="project-title">MP e-Nursery Project</h3>
+                        <p class="project-description">CMS and ERP system for MP e-Nursery with complete content
+                            management capabilities.</p>
+                        <div class="project-tech">
+                            <span>.NET Core</span><span>CMS</span><span>ERP</span><span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="education-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">Academic foundation in computer science</p>
+            </div>
+            <div class="education-grid">
+                <div class="education-card fade-in">
+                    <div class="education-icon">🎓</div>
+                    <div class="education-content">
+                        <h3>B.Tech in Computer Science Engineering</h3>
+                        <p>VNS College, Bhopal</p>
+                        <span>Completed</span>
+                    </div>
+                </div>
+                <div class="education-card fade-in">
+                    <div class="education-icon">📚</div>
+                    <div class="education-content">
+                        <h3>Diploma in Computer Science</h3>
+                        <p>Government Polytechnic College, Betul</p>
+                        <span>Completed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards" id="awards">
+        <div class="container">
+            <div class="awards-header">
+                <h2 class="section-title">Awards & Recognition</h2>
+                <p class="section-subtitle">Achievements that reflect dedication and excellence</p>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card fade-in">
+                    <div class="award-icon">🏆</div>
+                    <h3>Best Team Member Award</h3>
+                    <p>Honored for exceptional collaboration, support, and contributions to team projects, fostering a
+                        positive and productive work environment.</p>
+                </div>
+                <div class="award-card fade-in">
+                    <div class="award-icon">📜</div>
+                    <h3>CMMI Level 3 Certification</h3>
+                    <p>Completed examination for Technical Solution and Product Integration at SFA Technology,
+                        recognizing proficiency in CMMI Level 3 standards.</p>
+                </div>
+                <div class="award-card fade-in">
+                    <div class="award-icon">⭐</div>
+                    <h3>Best Development Award</h3>
+                    <p>Awarded for outstanding development contributions to the School Education Portal, showcasing
+                        excellence in full-stack development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss how I can help with your next project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        visions.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:mahaveer07sisodiya@gmail.com" class="contact-method">
+                            <div class="contact-method-icon">📧</div>
+                            <div class="contact-method-info">
+                                <span>Email</span>
+                                <strong>mahaveer07sisodiya[at]gmail[dot]com</strong>
+                            </div>
+                        </a>
+                        <a href="tel:+917987666551" class="contact-method">
+                            <div class="contact-method-icon">📱</div>
+                            <div class="contact-method-info">
+                                <span>Phone</span>
+                                <strong>+91 7987666551</strong>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📍</div>
+                            <div class="contact-method-info">
+                                <span>Location</span>
+                                <strong>Bhopal, Madhya Pradesh</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" action="mailto:mahaveer07sisodiya@gmail.com" method="post"
+                    enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Mahaveer Sisodiya" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="mahaveer07sisodiya[at]gmail[dot]com"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Mahaveer Sisodiya</div>
+                <div class="footer-social">
+                    <a href="mailto:mahaveer07sisodiya@gmail.com" class="social-link" title="Email">📧</a>
+                    <a href="tel:+917987666551" class="social-link" title="Phone">📱</a>
+                    <a href="#" class="social-link" title="LinkedIn">💼</a>
+                    <a href="#" class="social-link" title="GitHub">💻</a>
+                </div>
+                <p class="footer-text">© 2026 Mahaveer Sisodiya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Counter Animation Logic
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    const duration = 2000; // 2 seconds
+                    const frameDuration = 1000 / 60; // 60fps
+                    const totalFrames = Math.round(duration / frameDuration);
+                    let frame = 0;
+
+                    const animate = () => {
+                        frame++;
+                        const progress = frame / totalFrames;
+                        const easedProgress = 1 - Math.pow(1 - progress, 3); // Ease out cubic
+                        const current = Math.round(target * easedProgress);
+
+                        counter.innerText = current;
+
+                        if (frame < totalFrames) {
+                            requestAnimationFrame(animate);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+
+                    animate();
+                    counterObserver.unobserve(counter);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+    </script>
+</body>
+
+</html>
